@@ -52,6 +52,48 @@
     ]
   },
   {
+    "id": "21062469",
+    "make": "Audi",
+    "model": "RS6",
+    "full_name": "RS6 Avant 4.0 TFSI V8 quattro",
+    "price": 72900,
+    "mileage": 126900,
+    "year": 2021,
+    "horsepower": 600,
+    "fuel_type": "mhev-petrol",
+    "transmission": "automatic",
+    "body_type": "estate",
+    "images": [
+      "https://images.autoscout24.ch/public/listing/469/21062469/2002436661.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/1308590434.webp?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/121876370.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/1492454666.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/337957694.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/214235591.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/392860774.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/291107671.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/1112036094.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/625053892.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/243894780.jpg?w=768",
+      "https://images.autoscout24.ch/public/listing/469/21062469/156319134.jpg?w=768"
+    ],
+    "listing_url": "https://www.autoscout24.ch/fr/d/21062469",
+    "teaser": "Voiture Suisse - ABT by AMAG 515 kW / 880 Nm · Akrapovic titane · Vossen 22\" · carnet Audi complet - Toit ouvrant panoramique - Son Bang & Olufsen 3D - Caméras 360° - Affichage tête haute (Head-up display) - Régulateur de vitesse adaptatif (ACC) - Sièges avant électriques, chauffants et ventilés - Volant chauffant - Parfum d'ambiance intérieur - Finition intérieure carbone - Vitres arrière teintées - Ligne d'échappement Akrapovic en titane, clapets pilotables par télécommande, homologuée Jantes forgées Vossen HF-5 10.5 x 22\", homologuées et inscrites au permis - Ressorts courts H&R, inscrits au permis - Lame avant Maxton Design, homologuée - Freins carbone-céramique - Volant regarni à neuf en alcantara, détails en noir brillant",
+    "local_images": [
+      "audi-rs6-21062469-01.jpg",
+      "audi-rs6-21062469-03.jpg",
+      "audi-rs6-21062469-04.jpg",
+      "audi-rs6-21062469-05.jpg",
+      "audi-rs6-21062469-06.jpg",
+      "audi-rs6-21062469-07.jpg",
+      "audi-rs6-21062469-08.jpg",
+      "audi-rs6-21062469-09.jpg",
+      "audi-rs6-21062469-10.jpg",
+      "audi-rs6-21062469-11.jpg",
+      "audi-rs6-21062469-12.jpg"
+    ]
+  },
+  {
     "id": "21047751",
     "make": "Porsche",
     "model": "CAYENNE",
